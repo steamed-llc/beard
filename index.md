@@ -1,21 +1,14 @@
+[![Home](https://img.shields.io/badge/Home-A62207?style=flat)](.)
 [![Breadboard](https://img.shields.io/badge/Bread-board-red?style=flat)](breadboard)
-[![Firmware](https://img.shields.io/badge/Firm-ware-orange?style=flat)](firmware)
-[![Data Analysis](https://img.shields.io/badge/Data-Analysis-yellow?style=flat)](data)
+[![Raspberry Pi Pico](https://img.shields.io/badge/Pi-pico-orange?style=flat)](pico)
+[![Power Supply](https://img.shields.io/badge/Power-supply-yellow?style=flat)](power)
+[![Scintillator](https://img.shields.io/badge/Scintillator-green?style=flat)](scintillator)
+[![Detector](https://img.shields.io/badge/Detector-cyan?style=flat)](detector)
+[![Amplifier](https://img.shields.io/badge/Amplifier-blue?style=flat)](amplifier)
+[![Firmware](https://img.shields.io/badge/Firm-ware-magenta?style=flat)](firmware)
+[![Data Analysis](https://img.shields.io/badge/Spectrum-741D91?style=flat)](data)
 
-## Hardware
-- [6x6x10 mm3 BGO-based radiation detector](https://buy.stripe.com/5kQdR917f1BY6Kgdq73F600)
+BEARD™ packs every core building block of a professional [gamma-ray spectrometer](https://en.wikipedia.org/wiki/Gamma-ray_spectrometer) into the [most affordable](https://buy.stripe.com/5kQdR917f1BY6Kgdq73F600), open radiation detector platform anyone can learn from and build upon. It enables you to assemble circuits on a [breadboard](breadboard) to [amplify signals](amplifier) from a [scintillating crystal](scintillator) without soldering, [digitize](firmware) pulses via a [microcontroller](pico) without professional nuclear instruments, and transform recorded waveforms into [energy spectra](data) without programming. By lowering both the cost and technical barriers to experimental nuclear physics, BEARD™ brings hands-on radiation detection and education within reach of rural schools, small colleges, startups, and hobbyists alike.
+
 ![BGO-based Radiation Detector](https://stripe-camo.global.ssl.fastly.net/a879648a082c9f50ae844e5e8a7f0a6b9acbcce62cd0c6bd45c6cfbda81adf4f/68747470733a2f2f66696c65732e7374726970652e636f6d2f6c696e6b732f4d44423859574e6a64463878564868684e584245623235426554457a596a643466475a7358327870646d5666646e68464d554a59656b356e63475648546c64545647397955546c4d563249323030754c4c426b635572/6d65726368616e745f69643d616363745f315478613570446f6e4179313362377826636c69656e743d50524f445543545f415049)
-- [SiPM power supply board](https://buy.stripe.com/6oU28r17f80mfgMbhZ3F601)
-![SiPM power supply board](https://d1wqzb5bdbcre6.cloudfront.net/d2a1d3ae947e001ca817d04a0cb5605221b9dfa62e06afaf1188f50e683cae1c/68747470733a2f2f66696c65732e7374726970652e636f6d2f6c696e6b732f4d44423859574e6a64463878564868684e584245623235426554457a596a643466475a7358327870646d566665456871533355306354646b4d6a46556147685853336476625664475a326c363030463461557a624257/6d65726368616e745f69643d616363745f315478613570446f6e4179313362377826636c69656e743d50524f445543545f415049)
-- [Raspberry Pi Pico with pin heads and firmware](https://buy.stripe.com/5kQeVd7vD1BY7Okfyf3F602)
-![Raspberry Pi Pico with pin heads and firmware](https://stripe-camo.global.ssl.fastly.net/00c2fab5456bf91269b8f1190062850b3afe387c2c8dea98b1d08789b2cda430/68747470733a2f2f66696c65732e7374726970652e636f6d2f6c696e6b732f4d44423859574e6a64463878564868684e584245623235426554457a596a643466475a7358327870646d56664d48497955474674513035704f486c4f63574e455955744e52555279626b744e30305448326a58354538/6d65726368616e745f69643d616363745f315478613570446f6e4179313362377826636c69656e743d50524f445543545f415049)
-- [6x6 mm2 SiPM on PCB for breadboard mounting](https://buy.stripe.com/bJe3cv03b0xU0lSadV3F603)
-![6x6 mm2 SiPM on PCB](https://stripe-camo.global.ssl.fastly.net/b4349915d6861965541a5fc71daea42e0300a863aa956a387d374b7a667888f7/68747470733a2f2f66696c65732e7374726970652e636f6d2f6c696e6b732f4d44423859574e6a64463878564868684e584245623235426554457a596a643466475a7358327870646d566657557335616e5a5355334a5361576c316331677a55545632576c7075656c527030304d30504f44447446/6d65726368616e745f69643d616363745f315478613570446f6e4179313362377826636c69656e743d50524f445543545f415049)
-- [Detector assembly (SiPM + 6x6x10 mm3 BGO wrapped in 3D printed case and black tape)](https://buy.stripe.com/eVq28rg29eoK7Ok4TB3F604)
-<model-viewer src="assets/images/BGO6x6x10SiPM6x6.glb"
-    alt="Detector 3D model" 
-    ar 
-    camera-controls 
-    touch-action="pan-y" 
-    shadow-intensity="1">
-</model-viewer>
+
