@@ -29,6 +29,19 @@ NOTE that Rin in the amplification circuit diagram above is renamed to Rg and R'
 ![LM358 Pinout](https://www.homemade-circuits.com/wp-content/uploads/2019/06/LM358-internal-layout.png)
 <img src="https://stripe-camo.global.ssl.fastly.net/a879648a082c9f50ae844e5e8a7f0a6b9acbcce62cd0c6bd45c6cfbda81adf4f/68747470733a2f2f66696c65732e7374726970652e636f6d2f6c696e6b732f4d44423859574e6a64463878564868684e584245623235426554457a596a643466475a7358327870646d5666646e68464d554a59656b356e63475648546c64545647397955546c4d563249323030754c4c426b635572/6d65726368616e745f69643d616363745f315478613570446f6e4179313362377826636c69656e743d50524f445543545f415049" alt="analog circuit" style="clip-path: inset(0 0 200px 300px); margin: 0 0 -200px -300px">
 
+## Comparator
+
+We need a way to tell the [Raspberry Pi Pico](pico) to take data when our detector is struck by radiation. Due to the intrinsic randomness of radiation events, we cannot simply turn on the data acquisition periodically. Instead, we need to generate an electronic signal, called trigger, whenever the amplified detector signal goes above certain threshold. The trigger should be kept low when there is no signal and jump to a constant higher voltage when the detector signal is above the threshold. It also needs to go back to the low voltage when the detector signal falls back to its baseline. The Raspberry Pi Pico only records the signal waveform around the trigger signal.
+
+The circuit used to generate the trigger signal can be built around an op-amp as shown below. The threshold (a reference voltage, say 300 mV) is connected to the negative input of the op-amp. The amplified detector signal is connected to the positive input of hte op-amp. There is no feedback loop. When the detector signal is larger than the threshold, the output swings to Vcc, the positive bias of the op-amp. When the detector signal is smaller than the threshold, the output swings to Vee (or -Vcc as shown in the figure below), the negative bias of the op-amp. The output is our trigger signal.
+
+![op-amp-based comparator](https://www.electronics-tutorials.ws/wp-content/uploads/2018/05/opamp-opamp103.gif)
+
+A specific implementation of this circuit can be done using IC Chip [LM393][] in DIP-8 package. Vee can be connected to the ground so that the down swing of the output is fixed to zero. A 1k pull-up resistor is needed for the output to really reach a voltage near Vee.
+
+![LM393 based comparator circuit](https://www.ti.com/ods/images/SLCS005AH/GUID-FF22A149-F8DC-4C5C-A7D5-C5C03A9A9E35-low.gif)
+
 [op-amp]: https://www.electronics-tutorials.ws/opamp/opamp_1.html
 [LM358]: https://en.wikipedia.org/wiki/LM358
+[LM393]: https://www.ti.com/product/LM393
 [DIP]: https://en.wikipedia.org/wiki/Dual_in-line_package
